@@ -4,8 +4,8 @@
 Offline checks (default):
 - Top-level schema keys, date format, and summary counter consistency
 - Exact 30 game entries, unique slugs, and stable (play_mode, slug) ordering
-- Required per-game fields, valid play_mode and verification_status enums
-- HTTPS-only URLs and zero third-party directory contamination (dailiesgames.app)
+- Required per-game fields, valid play_mode enum, and 30/30 first-party verified status
+- Non-null HTTPS-only official_rules_url and play_url with zero third-party directory contamination
 
 Optional live check (--check-live):
 - Concurrently sends read-only HTTP requests to each sameround_url and verifies HTTP 200.
@@ -177,22 +177,22 @@ def validate_offline(dataset_path: Path) -> tuple[list[str], dict | None]:
         elif vstatus == "verified":
             verified_count += 1
             if not is_https_url(rules_url):
-                errors.append(f"{prefix}: verified entry must have an https:// official_rules_url.")
+                errors.append(f"{prefix}: verified entry must have a non-null https:// official_rules_url.")
             if not isinstance(checked_at, str) or not ISO_DATE_RE.match(checked_at):
                 errors.append(f"{prefix}: verified entry must have YYYY-MM-DD checked_at.")
         else:
             pending_count += 1
-            if rules_url is not None:
-                errors.append(
-                    f"{prefix}: pending_official_verification entry must have official_rules_url=null."
-                )
-            if checked_at is not None:
-                errors.append(
-                    f"{prefix}: pending_official_verification entry must have checked_at=null."
-                )
+            errors.append(
+                f"{prefix}: expected verification_status='verified' after 30/30 audit, got {vstatus!r}"
+            )
 
         if not isinstance(entry["notes"], str) or not entry["notes"].strip():
             errors.append(f"{prefix}: notes must be a non-empty string.")
+
+    if verified_count != 30 or pending_count != 0:
+        errors.append(
+            f"Expected all 30 games verified (0 pending), found verified={verified_count}, pending={pending_count}."
+        )
 
     if sort_keys != sorted(sort_keys):
         errors.append("games array is not stably sorted by (play_mode, slug).")

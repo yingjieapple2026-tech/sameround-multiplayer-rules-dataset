@@ -9,10 +9,10 @@
       "share-results": 10,
       "live-rooms": 10
     },
-    "verified_count": 24,
-    "pending_official_verification_count": 6,
-    "no_account_required_confirmed_count": 19,
-    "no_account_required_unknown_count": 11
+    "verified_count": 30,
+    "pending_official_verification_count": 0,
+    "no_account_required_confirmed_count": 25,
+    "no_account_required_unknown_count": 5
   },
   "games": [
     {
@@ -22,13 +22,13 @@
       "category": "word",
       "play_url": "https://www.nytimes.com/games/connections",
       "sameround_url": "https://sameroundgames.com/games/connections/",
-      "no_account_required": "unknown",
+      "no_account_required": true,
       "round_minutes": 5,
-      "reset_schedule": "Local midnight (unverified directly)",
-      "verification_status": "pending_official_verification",
-      "official_rules_url": null,
-      "checked_at": null,
-      "notes": "Pending first-party verification: direct fetch to nytimes.com timed out during the 2026-12-22 check. Free access, account prompts, and share behavior remain unverified."
+      "reset_schedule": "Daily",
+      "verification_status": "verified",
+      "official_rules_url": "https://www.nytimes.com/games/connections",
+      "checked_at": "2026-12-22",
+      "notes": "Direct browser check (2026-12-22, No. 1290) confirmed guest Play opens the live 'Create four groups of four!' board without login, free daily play with paid archive/ad-free subscription. Full round completion and share button were not executed."
     },
     {
       "slug": "cosmillion",
@@ -67,13 +67,13 @@
       "category": "geography",
       "play_url": "https://globle-game.com/",
       "sameround_url": "https://sameroundgames.com/games/globle/",
-      "no_account_required": "unknown",
+      "no_account_required": true,
       "round_minutes": 5,
-      "reset_schedule": null,
-      "verification_status": "pending_official_verification",
-      "official_rules_url": null,
-      "checked_at": null,
-      "notes": "Pending first-party verification: direct fetch to globle-game.com timed out during the 2026-12-22 check. Share card, reset schedule, and access rules remain unverified."
+      "reset_schedule": "Local midnight",
+      "verification_status": "verified",
+      "official_rules_url": "https://globle-game.com/faq",
+      "checked_at": "2026-12-22",
+      "notes": "Direct browser check of globle-game.com and /faq (2026-12-22, v1.10.9) confirmed guest play with no account prompt, free daily mystery country, midnight local reset, and shared daily answer. Full round completion and share button were not executed."
     },
     {
       "slug": "krillion",
@@ -112,13 +112,13 @@
       "category": "word",
       "play_url": "https://www.nytimes.com/games/strands",
       "sameround_url": "https://sameroundgames.com/games/strands/",
-      "no_account_required": "unknown",
+      "no_account_required": true,
       "round_minutes": 6,
-      "reset_schedule": "Local midnight (unverified directly)",
-      "verification_status": "pending_official_verification",
-      "official_rules_url": null,
-      "checked_at": null,
-      "notes": "Pending first-party verification: direct fetch to nytimes.com timed out during the 2026-12-22 check. Account prompts and share mechanics remain unverified."
+      "reset_schedule": "Daily",
+      "verification_status": "verified",
+      "official_rules_url": "https://www.nytimes.com/games/strands",
+      "checked_at": "2026-12-22",
+      "notes": "Direct browser check (2026-12-22, No. 1024) confirmed guest Play opens the live themed grid without login, free daily play with optional account and paid archive. Full round completion and share button were not executed."
     },
     {
       "slug": "waffle",
@@ -142,13 +142,13 @@
       "category": "word",
       "play_url": "https://www.nytimes.com/games/wordle/index.html",
       "sameround_url": "https://sameroundgames.com/games/wordle/",
-      "no_account_required": "unknown",
+      "no_account_required": true,
       "round_minutes": 4,
-      "reset_schedule": "Local midnight (unverified directly)",
-      "verification_status": "pending_official_verification",
-      "official_rules_url": null,
-      "checked_at": null,
-      "notes": "Pending first-party verification: direct fetch to nytimes.com timed out during the 2026-12-22 check. Guest play, reset schedule, and share behavior remain unverified."
+      "reset_schedule": "Daily at midnight",
+      "verification_status": "verified",
+      "official_rules_url": "https://www.nytimes.com/games/wordle/index.html",
+      "checked_at": "2026-12-22",
+      "notes": "Direct browser check (2026-12-22, No. 2012) confirmed guest Play opens the live 6x5 board without login, free daily puzzle with optional account/paid archive, and How To Play states midnight daily reset. Full round completion and share copy were not executed."
     },
     {
       "slug": "worldle",
@@ -217,13 +217,13 @@
       "category": "movies",
       "play_url": "https://framed.wtf/",
       "sameround_url": "https://sameroundgames.com/games/framed/",
-      "no_account_required": "unknown",
+      "no_account_required": true,
       "round_minutes": 4,
-      "reset_schedule": null,
-      "verification_status": "pending_official_verification",
-      "official_rules_url": null,
-      "checked_at": null,
-      "notes": "Pending first-party verification: direct fetch to framed.wtf timed out during the 2026-12-22 check. Free access and share output remain unverified."
+      "reset_schedule": "Daily at midnight",
+      "verification_status": "verified",
+      "official_rules_url": "https://framed.wtf/instructions",
+      "checked_at": "2026-12-22",
+      "notes": "Direct browser check of framed.wtf (#1747) and /instructions (2026-12-22) confirmed guest play with no account prompt, 6-guess frame reveal rules, midnight daily reset, and free archive link. Full round completion and share copy were not executed."
     },
     {
       "slug": "majority",
@@ -260,15 +260,15 @@
       "name": "Quordle",
       "play_mode": "share-results",
       "category": "word",
-      "play_url": "https://www.merriam-webster.com/games/quordle",
+      "play_url": "https://www.merriam-webster.com/games/quordle/#/",
       "sameround_url": "https://sameroundgames.com/games/quordle/",
-      "no_account_required": "unknown",
+      "no_account_required": true,
       "round_minutes": 7,
-      "reset_schedule": null,
-      "verification_status": "pending_official_verification",
-      "official_rules_url": null,
-      "checked_at": null,
-      "notes": "Pending first-party verification: official Merriam-Webster page returned an empty client shell and did not finish rendering during the 2026-12-22 check. Account, pricing, and result sharing remain unverified."
+      "reset_schedule": "Daily",
+      "verification_status": "verified",
+      "official_rules_url": "https://www.merriam-webster.com/games/quordle/#/",
+      "checked_at": "2026-12-22",
+      "notes": "Direct browser check (2026-12-22) confirmed Daily Classic (9 guesses for 4 words) opens directly in browser at /#/classic with no account required and free access. Full round completion and share grid copy were not executed."
     },
     {
       "slug": "rarest-answer",
