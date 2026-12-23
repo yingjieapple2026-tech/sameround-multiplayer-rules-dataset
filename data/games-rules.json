@@ -1,20 +1,35 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "source_site": "https://sameroundgames.com/",
   "summary": {
-    "total_games": 30,
+    "total_games": 31,
     "by_play_mode": {
-      "same-daily-challenge": 10,
+      "same-daily-challenge": 11,
       "share-results": 10,
       "live-rooms": 10
     },
-    "verified_count": 30,
+    "verified_count": 31,
     "pending_official_verification_count": 0,
-    "no_account_required_confirmed_count": 25,
+    "no_account_required_confirmed_count": 26,
     "no_account_required_unknown_count": 5
   },
   "games": [
+    {
+      "slug": "bidtrivia",
+      "name": "BidTrivia",
+      "play_mode": "same-daily-challenge",
+      "category": "trivia",
+      "play_url": "https://bidtrivia.com/",
+      "sameround_url": "https://sameroundgames.com/games/bidtrivia/",
+      "no_account_required": true,
+      "round_minutes": 4,
+      "reset_schedule": "00:00 UTC",
+      "verification_status": "verified",
+      "official_rules_url": "https://bidtrivia.com/how-to-play",
+      "checked_at": "2026-12-23",
+      "notes": "Direct browser check of bidtrivia.com, /how-to-play, and /about (2026-12-23) confirmed instant guest play with no account, ads, or paywall, 00:00 UTC daily 5-round reset, and built-in Duel Link. Submitted by creator via /for-creators/. Full 5-round completion was not executed."
+    },
     {
       "slug": "connections",
       "name": "Connections",
@@ -342,8 +357,8 @@
       "reset_schedule": "Live room (no daily reset)",
       "verification_status": "verified",
       "official_rules_url": "https://codenames.game/",
-      "checked_at": "2026-12-22",
-      "notes": "Official page asks for a nickname and says to share the room URL with friends. The current landing flow exposes room entry without an account form."
+      "checked_at": "2026-12-23",
+      "notes": "Official codenames.game page checked 2026-12-23 exposes nickname-only Enter Game lobby and room URL sharing with no sign-up or payment wall; verify any optional packs or app tiers on site."
     },
     {
       "slug": "gamingrooms",
@@ -402,8 +417,8 @@
       "reset_schedule": "Live room (no daily reset)",
       "verification_status": "verified",
       "official_rules_url": "https://guezzer.com/games/wavelength.html",
-      "checked_at": "2026-12-22",
-      "notes": "Official game guide states 2–12 players, no sign-up, browser/mobile play, rotating clue-giver and the play lobby link."
+      "checked_at": "2026-12-23",
+      "notes": "Official game guide and play.guezzer.com/pass checked 2026-12-23: 2–12 players, no sign-up, browser/mobile play, free shorter rooms, and optional Guezzer Pass for full settings."
     },
     {
       "slug": "jinxed",
