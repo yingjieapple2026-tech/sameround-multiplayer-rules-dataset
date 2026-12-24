@@ -3,15 +3,15 @@
   "updated_at": "2026-12-24",
   "source_site": "https://sameroundgames.com/",
   "summary": {
-    "total_games": 42,
+    "total_games": 52,
     "by_play_mode": {
-      "same-daily-challenge": 19,
-      "share-results": 12,
-      "live-rooms": 11
+      "same-daily-challenge": 25,
+      "share-results": 13,
+      "live-rooms": 14
     },
-    "verified_count": 42,
+    "verified_count": 52,
     "pending_official_verification_count": 0,
-    "no_account_required_confirmed_count": 37,
+    "no_account_required_confirmed_count": 47,
     "no_account_required_unknown_count": 5
   },
   "games": [
@@ -31,6 +31,21 @@
       "notes": "Direct browser check of bidtrivia.com, /how-to-play, and /about (2026-12-23) confirmed instant guest play with no account, ads, or paywall, 00:00 UTC daily 5-round reset, and built-in Duel Link. Submitted by creator via /for-creators/. Full 5-round completion was not executed."
     },
     {
+      "slug": "conexo",
+      "name": "Conexo",
+      "play_mode": "same-daily-challenge",
+      "category": "word",
+      "play_url": "https://conexo.ws/en/",
+      "sameround_url": "https://sameroundgames.com/games/conexo/",
+      "no_account_required": true,
+      "round_minutes": 4,
+      "reset_schedule": "Daily",
+      "verification_status": "verified",
+      "official_rules_url": "https://conexo.ws/en/",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of conexo.ws/en/ and /en/daily (2026-12-24) confirmed instant guest play on the live 16-word daily grouping grid with guess counter, Hint button, and author/reviewer credits, with no login wall. Exact reset hour and post-solve share output were not executed."
+    },
+    {
       "slug": "connections",
       "name": "Connections",
       "play_mode": "same-daily-challenge",
@@ -44,6 +59,21 @@
       "official_rules_url": "https://www.nytimes.com/games/connections",
       "checked_at": "2026-12-22",
       "notes": "Direct browser check (2026-12-22, No. 1290) confirmed guest Play opens the live 'Create four groups of four!' board without login, free daily play with paid archive/ad-free subscription. Full round completion and share button were not executed."
+    },
+    {
+      "slug": "contexto",
+      "name": "Contexto",
+      "play_mode": "same-daily-challenge",
+      "category": "word",
+      "play_url": "https://contexto.me/",
+      "sameround_url": "https://sameroundgames.com/games/contexto/",
+      "no_account_required": true,
+      "round_minutes": 5,
+      "reset_schedule": "Daily",
+      "verification_status": "verified",
+      "official_rules_url": "https://contexto.me/faq",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of contexto.me and /en/ (2026-12-24) confirmed guest browser play on the live daily puzzle with no login, Unlimited mode, clickable Previous games monthly calendar, and optional Login / Remove ads. Exact daily reset hour and post-win share output were not executed."
     },
     {
       "slug": "cosmillion",
@@ -166,6 +196,21 @@
       "notes": "Official landing page and FAQ checked 2026-12-22: same seven daily prompts, rarity scoring, Puffer Party room mode, ad-supported free play, and paid packs removing ads. Exact daily reset hour and full round flow still need hands-on testing."
     },
     {
+      "slug": "minute-cryptic",
+      "name": "Minute Cryptic",
+      "play_mode": "same-daily-challenge",
+      "category": "word",
+      "play_url": "https://www.minutecryptic.com/",
+      "sameround_url": "https://sameroundgames.com/games/minute-cryptic/",
+      "no_account_required": true,
+      "round_minutes": 3,
+      "reset_schedule": "Daily",
+      "verification_status": "verified",
+      "official_rules_url": "https://www.minutecryptic.com/",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of minutecryptic.com (2026-12-24) confirmed guest access to Today's daily cryptic clue with par, hints, and check controls without login, while /club and /custom prompt for sign-in. Exact reset hour and post-solve share card were not executed."
+    },
+    {
       "slug": "playpindrop",
       "name": "PlayPinDrop",
       "play_mode": "same-daily-challenge",
@@ -179,6 +224,51 @@
       "official_rules_url": "https://playpindrop.app/faq",
       "checked_at": "2026-12-22",
       "notes": "Official FAQ: same five places, about two minutes, local-midnight reset and challenge links. App Store: no account needed to play."
+    },
+    {
+      "slug": "puzzgrid",
+      "name": "PuzzGrid",
+      "play_mode": "same-daily-challenge",
+      "category": "word",
+      "play_url": "https://puzzgrid.com/",
+      "sameround_url": "https://sameroundgames.com/games/puzzgrid/",
+      "no_account_required": true,
+      "round_minutes": 3,
+      "reset_schedule": "Daily Grid of the Day",
+      "verification_status": "verified",
+      "official_rules_url": "https://puzzgrid.com/about",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of puzzgrid.com, /about, and Grid of the Day #125422 (2026-12-24) confirmed guest browser play without sign-in, 3-minute timer, 4x4 groups with 3-guess limit after two groups, free community archive, and optional PuzzGrid Pro membership. Full grid completion was not executed."
+    },
+    {
+      "slug": "semantle",
+      "name": "Semantle",
+      "play_mode": "same-daily-challenge",
+      "category": "word",
+      "play_url": "https://semantle.com/",
+      "sameround_url": "https://sameroundgames.com/games/semantle/",
+      "no_account_required": true,
+      "round_minutes": 8,
+      "reset_schedule": "Daily",
+      "verification_status": "verified",
+      "official_rules_url": "https://semantle.com/faq",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of semantle.com and /faq (2026-12-24, Game #1790) confirmed guest play with no login, unlimited guesses, word2vec semantic proximity scale, Hint/Give Up controls, Play Junior, Play Archive, and Teams menu links. Exact daily reset hour and full round completion were not executed."
+    },
+    {
+      "slug": "squaredle",
+      "name": "Squaredle",
+      "play_mode": "same-daily-challenge",
+      "category": "word",
+      "play_url": "https://squaredle.app/",
+      "sameround_url": "https://sameroundgames.com/games/squaredle/",
+      "no_account_required": true,
+      "round_minutes": 6,
+      "reset_schedule": "Daily at 11:00 UTC",
+      "verification_status": "verified",
+      "official_rules_url": "https://squaredle.app/",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of squaredle.app (2026-12-24) confirmed guest browser play after skipping the tutorial, daily main and 3x3 Express boards, 11:00 UTC (GMT+8 19:00) daily release schedule, bonus-word leaderboard, and optional Register/Sign in. Full board completion was not executed."
     },
     {
       "slug": "statele",
@@ -436,6 +526,21 @@
       "notes": "Official site: same daily prompts, seven 25-second questions, free browser play, no sign-up and shareable result."
     },
     {
+      "slug": "redactle",
+      "name": "Redactle",
+      "play_mode": "share-results",
+      "category": "trivia",
+      "play_url": "https://redactle.net/",
+      "sameround_url": "https://sameroundgames.com/games/redactle/",
+      "no_account_required": true,
+      "round_minutes": 8,
+      "reset_schedule": "Local midnight",
+      "verification_status": "verified",
+      "official_rules_url": "https://redactle.net/",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of redactle.net (#1722, 2026-12-24) confirmed guest browser play without login, 'New puzzle daily at 12:00 am your time' schedule, clickable monthly archive, Team up button, Share button, and 4 Hints. Full article solve and Team up room join were not executed."
+    },
+    {
       "slug": "timeguessr",
       "name": "TimeGuessr",
       "play_mode": "share-results",
@@ -556,6 +661,21 @@
       "notes": "Official changelog describes a shareable room link, live 1v1 turns, spectators and rematches. Account and current pricing remain unknown."
     },
     {
+      "slug": "geotastic",
+      "name": "Geotastic",
+      "play_mode": "live-rooms",
+      "category": "geography",
+      "play_url": "https://geotastic.net/",
+      "sameround_url": "https://sameroundgames.com/games/geotastic/",
+      "no_account_required": true,
+      "round_minutes": 10,
+      "reset_schedule": "Live room + daily events",
+      "verification_status": "verified",
+      "official_rules_url": "https://geotastic.net/home",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of geotastic.net/home (2026-12-24) confirmed crowdfunded free multiplayer model, Quick Play ('Play Geotastic with up to two friends in just a few clicks'), daily community events, and free account registration for Highscore Hunts and matchmaking. Full Quick Play session was not executed."
+    },
+    {
       "slug": "guezzer",
       "name": "Wavelength · Guezzer",
       "play_mode": "live-rooms",
@@ -616,6 +736,21 @@
       "notes": "Official game page states 2–10 players, five to ten minutes, free/no signup, shared room code and simultaneous answers."
     },
     {
+      "slug": "openguessr",
+      "name": "OpenGuessr",
+      "play_mode": "live-rooms",
+      "category": "geography",
+      "play_url": "https://openguessr.com/",
+      "sameround_url": "https://sameroundgames.com/games/openguessr/",
+      "no_account_required": true,
+      "round_minutes": 5,
+      "reset_schedule": "Live multiplayer + daily competition",
+      "verification_status": "verified",
+      "official_rules_url": "https://openguessr.com/",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of openguessr.com and its About/Competitions views (2026-12-24) confirmed free unlimited Street View guessing with 'No account is required', Multiplayer menu, and Daily Competition (1 round, 120s). Full multiplayer match join was not executed."
+    },
+    {
       "slug": "skribbl",
       "name": "Skribbl.io",
       "play_mode": "live-rooms",
@@ -644,6 +779,21 @@
       "official_rules_url": "https://tutigamesonline.com/en/stop-categories-game",
       "checked_at": "2026-12-22",
       "notes": "Official game page documents 2–8 players, room codes, round timers, live scoring and browser guest play."
+    },
+    {
+      "slug": "worldguessr",
+      "name": "WorldGuessr",
+      "play_mode": "live-rooms",
+      "category": "geography",
+      "play_url": "https://www.worldguessr.com/",
+      "sameround_url": "https://sameroundgames.com/games/worldguessr/",
+      "no_account_required": true,
+      "round_minutes": 5,
+      "reset_schedule": "Live party + daily challenge",
+      "verification_status": "verified",
+      "official_rules_url": "https://www.worldguessr.com/",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of worldguessr.com (2026-12-24) confirmed guest browser play ('Unlimited rounds, no account needed'), Create Party / Join Party buttons, Ranked Duel, Ranked 2v2, Daily Challenge, and Community Maps. Full party match was not executed."
     }
   ]
 }
