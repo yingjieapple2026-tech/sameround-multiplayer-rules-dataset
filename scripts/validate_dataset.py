@@ -3,8 +3,8 @@
 
 Offline checks (default):
 - Top-level schema keys, date format, and summary counter consistency
-- Exact 57 game entries, unique slugs, and stable (play_mode, slug) ordering
-- Required per-game fields, valid play_mode enum, and 57/57 first-party verified status
+- Non-empty dataset, unique slugs, and stable (play_mode, slug) ordering
+- Public fields only, valid play_mode enum, and first-party verification for every game
 - Non-null HTTPS-only official_rules_url and play_url with zero third-party directory contamination
 
 Optional live check (--check-live):
@@ -20,14 +20,15 @@ import re
 import sys
 import urllib.error
 import urllib.request
+from datetime import date
 from pathlib import Path
+from urllib.parse import urlsplit
 
 VALID_PLAY_MODES = ("same-daily-challenge", "share-results", "live-rooms")
 PLAY_MODE_ORDER = {mode: idx for idx, mode in enumerate(VALID_PLAY_MODES)}
 VALID_VERIFICATION_STATUSES = ("verified", "pending_official_verification")
 DISALLOWED_DOMAINS = ("dailiesgames.app",)
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
-ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 REQUIRED_TOP_LEVEL_KEYS = (
     "schema_version",
@@ -55,16 +56,32 @@ REQUIRED_GAME_KEYS = (
 
 
 def is_https_url(value: object) -> bool:
-    return isinstance(value, str) and value.startswith("https://") and len(value) > len("https://")
+    if not isinstance(value, str) or re.search(r"\s", value):
+        return False
+    try:
+        url = urlsplit(value)
+        return url.scheme == "https" and bool(url.hostname) and url.username is None
+    except ValueError:
+        return False
+
+
+def is_date(value: object) -> bool:
+    try:
+        return isinstance(value, str) and date.fromisoformat(value).isoformat() == value
+    except ValueError:
+        return False
 
 
 def validate_offline(dataset_path: Path) -> tuple[list[str], dict | None]:
     errors: list[str] = []
 
-    if not dataset_path.is_file():
+    if dataset_path == Path("-"):
+        raw_text = sys.stdin.read()
+    elif dataset_path.is_file():
+        raw_text = dataset_path.read_text(encoding="utf-8")
+    else:
         return [f"Dataset file not found: {dataset_path}"], None
 
-    raw_text = dataset_path.read_text(encoding="utf-8")
     lower_raw = raw_text.lower()
     for banned in DISALLOWED_DOMAINS:
         if banned in lower_raw:
@@ -78,13 +95,12 @@ def validate_offline(dataset_path: Path) -> tuple[list[str], dict | None]:
     if not isinstance(data, dict):
         return ["Top-level JSON value must be an object."], None
 
-    for key in REQUIRED_TOP_LEVEL_KEYS:
-        if key not in data:
-            errors.append(f"Missing top-level key: {key}")
+    if set(data) != set(REQUIRED_TOP_LEVEL_KEYS):
+        errors.append("Top-level fields do not match the public schema.")
 
-    if not isinstance(data.get("schema_version"), str) or not data["schema_version"]:
-        errors.append("schema_version must be a non-empty string.")
-    if not isinstance(data.get("updated_at"), str) or not ISO_DATE_RE.match(data["updated_at"]):
+    if data.get("schema_version") != "1.0.0":
+        errors.append("Unsupported schema version.")
+    if not is_date(data.get("updated_at")):
         errors.append("updated_at must match YYYY-MM-DD.")
     if data.get("source_site") != "https://sameroundgames.com/":
         errors.append("source_site must be 'https://sameroundgames.com/'.")
@@ -94,8 +110,8 @@ def validate_offline(dataset_path: Path) -> tuple[list[str], dict | None]:
         errors.append("games must be a JSON array.")
         return errors, data
 
-    if len(games) != 57:
-        errors.append(f"Expected 57 games, found {len(games)}.")
+    if not games:
+        errors.append("No games in dataset.")
 
     seen_slugs: set[str] = set()
     mode_counts = {mode: 0 for mode in VALID_PLAY_MODES}
@@ -115,6 +131,10 @@ def validate_offline(dataset_path: Path) -> tuple[list[str], dict | None]:
         if missing:
             errors.append(f"{prefix}: missing required keys: {', '.join(missing)}")
             continue
+        if set(entry) != set(REQUIRED_GAME_KEYS):
+            errors.append(f"{prefix}: unexpected fields outside the public schema.")
+        if re.search(r"[\w.+-]+@[\w.-]+\.\w+", json.dumps(entry, ensure_ascii=False)):
+            errors.append(f"{prefix}: possible email address in public data.")
 
         slug = entry["slug"]
         if not isinstance(slug, str) or not SLUG_RE.match(slug):
@@ -178,21 +198,18 @@ def validate_offline(dataset_path: Path) -> tuple[list[str], dict | None]:
             verified_count += 1
             if not is_https_url(rules_url):
                 errors.append(f"{prefix}: verified entry must have a non-null https:// official_rules_url.")
-            if not isinstance(checked_at, str) or not ISO_DATE_RE.match(checked_at):
+            if not is_date(checked_at):
                 errors.append(f"{prefix}: verified entry must have YYYY-MM-DD checked_at.")
+            elif is_date(data.get("updated_at")) and checked_at > data["updated_at"]:
+                errors.append(f"{prefix}: checked_at is later than updated_at.")
         else:
             pending_count += 1
             errors.append(
-                f"{prefix}: expected verification_status='verified' after 57/57 audit, got {vstatus!r}"
+                f"{prefix}: expected verification_status='verified', got {vstatus!r}"
             )
 
         if not isinstance(entry["notes"], str) or not entry["notes"].strip():
             errors.append(f"{prefix}: notes must be a non-empty string.")
-
-    if verified_count != 57 or pending_count != 0:
-        errors.append(
-            f"Expected all 57 games verified (0 pending), found verified={verified_count}, pending={pending_count}."
-        )
 
     if sort_keys != sorted(sort_keys):
         errors.append("games array is not stably sorted by (play_mode, slug).")
@@ -209,11 +226,11 @@ def validate_offline(dataset_path: Path) -> tuple[list[str], dict | None]:
             "no_account_required_confirmed_count": no_account_confirmed,
             "no_account_required_unknown_count": no_account_unknown,
         }
+        if set(summary) != set(expected_summary):
+            errors.append("Summary fields do not match the public schema.")
         for key, expected_val in expected_summary.items():
-            if summary.get(key) != expected_val:
-                errors.append(
-                    f"summary.{key} mismatch: expected {expected_val!r}, got {summary.get(key)!r}"
-                )
+            if json.dumps(summary.get(key), sort_keys=True) != json.dumps(expected_val, sort_keys=True):
+                errors.append(f"summary.{key} mismatch: expected {expected_val!r}.")
 
     return errors, data
 
@@ -246,7 +263,7 @@ def check_live_urls(games: list[dict], timeout: float, workers: int) -> list[str
 def main() -> int:
     default_path = Path(__file__).resolve().parent.parent / "data" / "games-rules.json"
     parser = argparse.ArgumentParser(description="Validate SameRound multiplayer rules dataset.")
-    parser.add_argument("--file", type=Path, default=default_path, help="Path to games-rules.json")
+    parser.add_argument("--file", type=Path, default=default_path, help="Path to games-rules.json or - for stdin")
     parser.add_argument(
         "--check-live",
         action="store_true",

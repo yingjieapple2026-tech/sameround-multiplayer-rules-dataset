@@ -1,33 +1,30 @@
 # SameRound Multiplayer Rules Dataset
 
-A small, MIT-licensed JSON dataset and zero-dependency Python validator documenting 57 browser games that friends can play together, either asynchronously on the same daily set or live in a shared room.
+[games-rules.json](data/games-rules.json) records how friends play browser games together, from sharing daily results to joining live rooms. The file starts with a `summary` of the games, play modes, verification status and guest access in this snapshot.
 
 I maintain [SameRound](https://sameroundgames.com/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme) and publish this companion repository so researchers, directory builders, and game creators can inspect the underlying verification records directly instead of scraping HTML pages.
 
 ## What this dataset covers
 
-Every game in `data/games-rules.json` is grouped into one of three friend-play mechanics:
+Every game in `data/games-rules.json` is grouped into one of three friend-play mechanics.
 
-| Play mode | Live collection | Total | Verified rules | Pending official check | Confirmed no-account |
-| --- | --- | ---: | ---: | ---: | ---: |
-| `same-daily-challenge` | [Same Daily Challenge](https://sameroundgames.com/same-daily-challenge/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme) | 26 | 26 | 0 | 25 |
-| `share-results` | [Share Results](https://sameroundgames.com/share-results/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme) | 13 | 13 | 0 | 10 |
-| `live-rooms` | [Live Rooms](https://sameroundgames.com/live-rooms/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme) | 18 | 18 | 0 | 17 |
-| **Total** | [All 57 games on SameRound](https://sameroundgames.com/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme) | **57** | **57** | **0** | **52** |
+| Play mode | Live collection |
+| --- | --- |
+| `same-daily-challenge` | [Same Daily Challenge](https://sameroundgames.com/same-daily-challenge/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme) |
+| `share-results` | [Share Results](https://sameroundgames.com/share-results/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme) |
+| `live-rooms` | [Live Rooms](https://sameroundgames.com/live-rooms/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme) |
 
-Of the 52 confirmed no-account titles, 50 state or demonstrate in browser that no signup is required to play the main mode, and 2 (`arena`, `geotastic`) support guest / quick-play rooms with optional sign-in for extra modes or score sync. Browse that subset directly on the [No-Account Browser Games](https://sameroundgames.com/no-account-browser-games/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme) page. The remaining 5 entries (`daily-lock`, `nerdle`, `majority`, `up-down-up-time`, and `geogrid`) stay marked `"unknown"` until a direct guest browser check confirms the current login flow.
+A game can support guest play even if it offers sign-in for score sync or extra modes. The [No-Account Browser Games](https://sameroundgames.com/no-account-browser-games/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme) collection lists confirmed guest options. Check each record’s `notes` for limits on what was tested.
 
-Filtered live views on SameRound also slice these 57 games by session length and format, including [Daily Geography Games](https://sameroundgames.com/daily-geography-games/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme) (13 verified titles), [Daily Word Games](https://sameroundgames.com/daily-word-games/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme) (11 verified titles), [Daily Trivia Games](https://sameroundgames.com/daily-trivia-games/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme) (9 verified titles), [Games Like GeoGuessr](https://sameroundgames.com/games-like-geoguessr/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme) (12 free alternatives), [Games Like Connections](https://sameroundgames.com/games-like-connections/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme) (9 word-grouping games), [Games Like Gartic Phone](https://sameroundgames.com/games-like-gartic-phone/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme) (10 drawing & party rooms), [Games Like Wordle With Friends](https://sameroundgames.com/games-like-wordle-with-friends/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme), [Games Like Skribbl.io](https://sameroundgames.com/games-like-skribbl-io/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme), and [Games to Play on Zoom and Discord](https://sameroundgames.com/games-to-play-on-zoom-discord/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme). Independent game builders can submit or update their own entry via [For Creators](https://sameroundgames.com/for-creators/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme).
+The live directory can change between snapshots. Browse by format in [Daily Geography Games](https://sameroundgames.com/daily-geography-games/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme), [Daily Word Games](https://sameroundgames.com/daily-word-games/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme), [Daily Trivia Games](https://sameroundgames.com/daily-trivia-games/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme), [Games Like GeoGuessr](https://sameroundgames.com/games-like-geoguessr/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme), [Games Like Connections](https://sameroundgames.com/games-like-connections/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme), [Games Like Gartic Phone](https://sameroundgames.com/games-like-gartic-phone/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme), [Games Like Wordle With Friends](https://sameroundgames.com/games-like-wordle-with-friends/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme), [Games Like Skribbl.io](https://sameroundgames.com/games-like-skribbl-io/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme), and [Games to Play on Zoom and Discord](https://sameroundgames.com/games-to-play-on-zoom-discord/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme). Independent game builders can submit or update their own entry via [For Creators](https://sameroundgames.com/for-creators/?utm_source=github&utm_medium=referral&utm_campaign=rules_dataset_readme).
 
 ## First-party verification status
 
-As of 2026-12-24, all 57 entries carry `verification_status: "verified"` with a non-null first-party `official_rules_url` (an official game page, FAQ, instructions guide, changelog, or publisher press page) and a `checked_at` date (`2026-12-22`, `2026-12-23`, or `2026-12-24`).
-
-The 2026-12-24 expansion adds 26 directly verified entries: three creator submissions (`half-and-half`, `glass-sudoku`, `puzzle-block-torture`), 9 daily geography titles (`travle`, `flagle`, `wheretaken`, `statele`, `tradle`, `globle-capitals`, `geoconnections`, `countryle`, `timeguessr`), 3 free Street View GeoGuessr alternatives (`openguessr`, `worldguessr`, `geotastic`), 7 daily word/grouping/deduction titles (`contexto`, `semantle`, `squaredle`, `minute-cryptic`, `conexo`, `puzzgrid`, `redactle`), and 4 browser drawing & meme party rooms (`make-it-meme`, `drawize`, `gartic-io`, `drawasaurus`). Third-party aggregator URLs remain excluded so every `official_rules_url` resolves to a first-party source.
+The snapshot date in `updated_at` is the most recent `checked_at` date. Each verified record links to an official game page, FAQ, instructions guide, changelog or publisher page. The validator checks data consistency offline. It cannot establish who runs a site or whether the game rules have since changed.
 
 ## Sample records
 
-Eight representative entries from `data/games-rules.json` across all three play modes:
+Examples from the December 24, 2026 snapshot cover all three play modes.
 
 | Slug | Mode | Category | Minutes | No account | Status | Official rules URL |
 | --- | --- | --- | ---: | --- | --- | --- |
@@ -42,25 +39,25 @@ Eight representative entries from `data/games-rules.json` across all three play 
 
 ## Schema fields
 
-Each object inside the top-level `games` array contains 13 fields:
+Each object inside the top-level `games` array contains the following fields.
 
 - `slug`, `name`, `play_mode`, and `category` identify the game and its mechanic bucket (`same-daily-challenge`, `share-results`, or `live-rooms`).
 - `play_url` links directly to the official game domain, and `sameround_url` links to the corresponding detail page on SameRound.
-- `no_account_required` is `true` when first-party sources or direct browser checks confirm guest or no-signup play, or `"unknown"` when unverified.
+- `no_account_required` is `true` when first-party sources or direct browser checks confirm guest or no-signup play, `false` when sign-in is required and `"unknown"` when unverified.
 - `round_minutes` and `reset_schedule` store stated session duration and daily reset cadence, or `null` when not published.
 - `verification_status`, `official_rules_url`, `checked_at`, and `notes` record the first-party source, audit date, and any remaining caveats such as unexecuted share-card clicks.
 
 ## Local validation
 
-The validator uses only the Python 3 standard library. Run the offline schema and hygiene check from the repository root:
+The validator uses only the Python 3 standard library. Run the offline schema and hygiene check from the repository root.
 
 ```bash
 python3 scripts/validate_dataset.py
 ```
 
-It checks JSON structure, required keys, unique slugs, stable `(play_mode, slug)` sorting, 57/57 `verified` coverage, non-null HTTPS `official_rules_url` values, summary counter accuracy, and zero third-party directory links.
+It checks the public schema, unique slugs, stable `(play_mode, slug)` sorting, verification dates and status, HTTPS links, blocked domains and summary counts. To validate a proposed snapshot without writing a file, pipe its JSON to `python3 scripts/validate_dataset.py --file -`.
 
-To also send read-only HTTP requests to all 57 `sameround_url` entries and verify HTTP 200 responses:
+The optional live check requests every `sameround_url` and expects HTTP 200.
 
 ```bash
 python3 scripts/validate_dataset.py --check-live
