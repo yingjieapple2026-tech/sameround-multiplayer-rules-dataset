@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "source_site": "https://sameroundgames.com/",
   "summary": {
-    "total_games": 31,
+    "total_games": 42,
     "by_play_mode": {
-      "same-daily-challenge": 11,
-      "share-results": 10,
-      "live-rooms": 10
+      "same-daily-challenge": 19,
+      "share-results": 12,
+      "live-rooms": 11
     },
-    "verified_count": 31,
+    "verified_count": 42,
     "pending_official_verification_count": 0,
-    "no_account_required_confirmed_count": 26,
+    "no_account_required_confirmed_count": 37,
     "no_account_required_unknown_count": 5
   },
   "games": [
@@ -76,6 +76,51 @@
       "notes": "Official guide states one shared daily lock and a shareable square result. Account and price remain unknown; a full guest-round check is still needed."
     },
     {
+      "slug": "flagle",
+      "name": "Flagle",
+      "play_mode": "same-daily-challenge",
+      "category": "geography",
+      "play_url": "https://www.flagle.io/",
+      "sameround_url": "https://sameroundgames.com/games/flagle/",
+      "no_account_required": true,
+      "round_minutes": 3,
+      "reset_schedule": "Local midnight",
+      "verification_status": "verified",
+      "official_rules_url": "https://www.flagle.io/faq",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of flagle.io, /rules, and /faq (2026-12-24) confirmed guest play on the live daily 6-guess grid with no login, 0:00 local-time daily reset, ads on free play, and Teuteuf Passport paywall for archive access. Full round completion and share output were not executed."
+    },
+    {
+      "slug": "geoconnections",
+      "name": "GeoConnections",
+      "play_mode": "same-daily-challenge",
+      "category": "geography",
+      "play_url": "https://geoconnections.net/",
+      "sameround_url": "https://sameroundgames.com/games/geoconnections/",
+      "no_account_required": true,
+      "round_minutes": 5,
+      "reset_schedule": "Local midnight",
+      "verification_status": "verified",
+      "official_rules_url": "https://geoconnections.net/faq",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of geoconnections.net and /faq (2026-12-24) confirmed guest access to the live 4×4 daily board with 4 lives, Easy/Infinity/Create Your Own modes, midnight local-time reset, and ad-supported free play with optional Teuteuf Passport. Full round completion was not executed."
+    },
+    {
+      "slug": "glass-sudoku",
+      "name": "Glass Sudoku",
+      "play_mode": "same-daily-challenge",
+      "category": "logic",
+      "play_url": "https://spunkygames.com/games/glass-sudoku",
+      "sameround_url": "https://sameroundgames.com/games/glass-sudoku/",
+      "no_account_required": true,
+      "round_minutes": 8,
+      "reset_schedule": "Local midnight (device date)",
+      "verification_status": "verified",
+      "official_rules_url": "https://spunkygames.com/games/glass-sudoku",
+      "checked_at": "2026-12-24",
+      "notes": "Direct first-party check of spunkygames.com/games/glass-sudoku (2026-12-24) confirmed free browser play, no account required, three daily difficulties keyed to device date, local browser save of daily results and times, and no countdown clock. Submitted by creator via /for-creators/. Full daily board completion was not executed."
+    },
+    {
       "slug": "globle",
       "name": "Globle",
       "play_mode": "same-daily-challenge",
@@ -89,6 +134,21 @@
       "official_rules_url": "https://globle-game.com/faq",
       "checked_at": "2026-12-22",
       "notes": "Direct browser check of globle-game.com and /faq (2026-12-22, v1.10.9) confirmed guest play with no account prompt, free daily mystery country, midnight local reset, and shared daily answer. Full round completion and share button were not executed."
+    },
+    {
+      "slug": "globle-capitals",
+      "name": "Globle: Capitals",
+      "play_mode": "same-daily-challenge",
+      "category": "geography",
+      "play_url": "https://globle-capitals.com/",
+      "sameround_url": "https://sameroundgames.com/games/globle-capitals/",
+      "no_account_required": true,
+      "round_minutes": 5,
+      "reset_schedule": "Local midnight",
+      "verification_status": "verified",
+      "official_rules_url": "https://globle-capitals.com/faq",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of globle-capitals.com, /game, and /faq (2026-12-24) confirmed guest play with no login, unlimited guesses on the daily mystery capital, free practice mode, Statistics Share button, ad-supported play, and midnight local-time reset. Full round completion was not executed."
     },
     {
       "slug": "krillion",
@@ -121,6 +181,21 @@
       "notes": "Official FAQ: same five places, about two minutes, local-midnight reset and challenge links. App Store: no account needed to play."
     },
     {
+      "slug": "statele",
+      "name": "Statele",
+      "play_mode": "same-daily-challenge",
+      "category": "geography",
+      "play_url": "https://statele.teuteuf.fr/",
+      "sameround_url": "https://sameroundgames.com/games/statele/",
+      "no_account_required": true,
+      "round_minutes": 3,
+      "reset_schedule": "Local midnight",
+      "verification_status": "verified",
+      "official_rules_url": "https://statele.teuteuf.fr/rules",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of statele.teuteuf.fr and /rules (2026-12-24) confirmed guest play on the 6-guess daily board with no login, 56-state/territory pool, 0:00 local-time reset, ad-supported free play, and Teuteuf Passport for archive access. Full round completion and share output were not executed."
+    },
+    {
       "slug": "strands",
       "name": "Strands",
       "play_mode": "same-daily-challenge",
@@ -136,6 +211,36 @@
       "notes": "Direct browser check (2026-12-22, No. 1024) confirmed guest Play opens the live themed grid without login, free daily play with optional account and paid archive. Full round completion and share button were not executed."
     },
     {
+      "slug": "tradle",
+      "name": "OEC Tradle",
+      "play_mode": "same-daily-challenge",
+      "category": "geography",
+      "play_url": "https://games.oec.world/en/tradle/",
+      "sameround_url": "https://sameroundgames.com/games/tradle/",
+      "no_account_required": true,
+      "round_minutes": 4,
+      "reset_schedule": "Daily (exact hour not stated)",
+      "verification_status": "verified",
+      "official_rules_url": "https://games.oec.world/en/tradle/",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of games.oec.world/en/tradle/ (2026-12-24) confirmed instant guest access to the 6-guess daily export treemap with no login and ad-supported free play. Exact daily reset hour and post-round share output were not confirmed."
+    },
+    {
+      "slug": "travle",
+      "name": "Travle",
+      "play_mode": "same-daily-challenge",
+      "category": "geography",
+      "play_url": "https://travle.earth/",
+      "sameround_url": "https://sameroundgames.com/games/travle/",
+      "no_account_required": true,
+      "round_minutes": 3,
+      "reset_schedule": "Daily (exact hour not stated)",
+      "verification_status": "verified",
+      "official_rules_url": "https://travle.earth/extra_info",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of travle.earth and /extra_info (2026-12-24) confirmed instant guest play with no login, dynamic guess budget based on route length, share route button, free daily/weekly/practice modes, and ad-supported play with optional Teuteuf Passport. Exact daily reset hour was not stated; full route completion was not executed."
+    },
+    {
       "slug": "waffle",
       "name": "Waffle",
       "play_mode": "same-daily-challenge",
@@ -149,6 +254,21 @@
       "official_rules_url": "https://wafflegame.net/daily",
       "checked_at": "2026-12-22",
       "notes": "Official game page checked 2026-12-22: Daily Waffle browser board, clipboard share/copy output, Next Waffle countdown, optional login for syncing stats, and optional premium packs. Exact reset timezone still needs hands-on check."
+    },
+    {
+      "slug": "wheretaken",
+      "name": "WhereTaken",
+      "play_mode": "same-daily-challenge",
+      "category": "geography",
+      "play_url": "https://wheretaken.teuteuf.fr/",
+      "sameround_url": "https://sameroundgames.com/games/wheretaken/",
+      "no_account_required": true,
+      "round_minutes": 4,
+      "reset_schedule": "Daily (exact hour not stated)",
+      "verification_status": "verified",
+      "official_rules_url": "https://wheretaken.teuteuf.fr/rules",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of wheretaken.teuteuf.fr and /rules (2026-12-24) confirmed guest browser play on the 6-guess daily photo puzzle with no login, distance/direction clues, ad-supported free daily play, and Teuteuf Passport paywall for archive access. Exact daily reset hour and post-round share button were not confirmed."
     },
     {
       "slug": "wordle",
@@ -194,6 +314,21 @@
       "official_rules_url": "https://bandle.app/",
       "checked_at": "2026-12-22",
       "notes": "Official web app inspected in browser on 2026-12-22: Daily Bandle, Quick Play, Past 7 Days, Multi-player and free latest songs with optional themed packs; no login gate on entry. Share card output and exact reset hour still need a completed round check."
+    },
+    {
+      "slug": "countryle",
+      "name": "Countryle",
+      "play_mode": "share-results",
+      "category": "geography",
+      "play_url": "https://countryle.com/",
+      "sameround_url": "https://sameroundgames.com/games/countryle/",
+      "no_account_required": true,
+      "round_minutes": 4,
+      "reset_schedule": "Daily (exact hour not stated)",
+      "verification_status": "verified",
+      "official_rules_url": "https://countryle.com/",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of countryle.com (2026-12-24) confirmed guest browser play with no login, 5-attribute clue rows with unlimited attempts, Share Results in the onboarding guide, and free daily access alongside a sponsored link and Ko-fi button. Exact daily reset hour was not stated."
     },
     {
       "slug": "factle",
@@ -301,6 +436,21 @@
       "notes": "Official site: same daily prompts, seven 25-second questions, free browser play, no sign-up and shareable result."
     },
     {
+      "slug": "timeguessr",
+      "name": "TimeGuessr",
+      "play_mode": "share-results",
+      "category": "geography",
+      "play_url": "https://timeguessr.com/",
+      "sameround_url": "https://sameroundgames.com/games/timeguessr/",
+      "no_account_required": true,
+      "round_minutes": 6,
+      "reset_schedule": "Daily (exact hour not stated)",
+      "verification_status": "verified",
+      "official_rules_url": "https://timeguessr.com/",
+      "checked_at": "2026-12-24",
+      "notes": "Direct browser check of timeguessr.com, /play?mode=daily, and /archive (2026-12-24) confirmed guest play into round 1/5 with no login, year slider plus map pin scoring, clickable Archive calendar without a paywall, and Multiplayer / Create a Game menu entries. Exact daily reset hour and post-round share format were not confirmed."
+    },
+    {
       "slug": "up-down-up-time",
       "name": "Up-Down-Up Time!",
       "play_mode": "share-results",
@@ -343,7 +493,7 @@
       "verification_status": "verified",
       "official_rules_url": "https://shevato.com/apps/arena/",
       "checked_at": "2026-12-22",
-      "notes": "Guest room play requires no account; optional sign-in syncs cross-device scores. Official page describes room creation, invite links, room-code joining, guest play and password-protected rooms."
+      "notes": "Official page describes room creation, invite links, room-code joining, guest play and password-protected rooms."
     },
     {
       "slug": "codenames",
@@ -419,6 +569,21 @@
       "official_rules_url": "https://guezzer.com/games/wavelength.html",
       "checked_at": "2026-12-23",
       "notes": "Official game guide and play.guezzer.com/pass checked 2026-12-23: 2–12 players, no sign-up, browser/mobile play, free shorter rooms, and optional Guezzer Pass for full settings."
+    },
+    {
+      "slug": "half-and-half",
+      "name": "Half & Half",
+      "play_mode": "live-rooms",
+      "category": "drawing",
+      "play_url": "https://halfandhalf.games/",
+      "sameround_url": "https://sameroundgames.com/games/half-and-half/",
+      "no_account_required": true,
+      "round_minutes": 2,
+      "reset_schedule": "Live room or 7-day async link",
+      "verification_status": "verified",
+      "official_rules_url": "https://halfandhalf.games/",
+      "checked_at": "2026-12-24",
+      "notes": "Direct first-party check of halfandhalf.games (2026-12-24) confirmed free 2-player browser drawing with no login, 30-second blind timer (+10s upload grace), Left/Right and Top/Bottom splits, private room code / custom prompt play, 7-day pass-along async link, and local 1200px PNG export. Submitted via /for-creators/. Full 2-player live match was not executed."
     },
     {
       "slug": "jinxed",
