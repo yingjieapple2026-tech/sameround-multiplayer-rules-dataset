@@ -3,15 +3,15 @@
   "updated_at": "2026-12-24",
   "source_site": "https://sameroundgames.com/",
   "summary": {
-    "total_games": 52,
+    "total_games": 56,
     "by_play_mode": {
       "same-daily-challenge": 25,
       "share-results": 13,
-      "live-rooms": 14
+      "live-rooms": 18
     },
-    "verified_count": 52,
+    "verified_count": 56,
     "pending_official_verification_count": 0,
-    "no_account_required_confirmed_count": 47,
+    "no_account_required_confirmed_count": 51,
     "no_account_required_unknown_count": 5
   },
   "games": [
@@ -616,6 +616,36 @@
       "notes": "Official codenames.game page checked 2026-12-23 exposes nickname-only Enter Game lobby and room URL sharing with no sign-up or payment wall; verify any optional packs or app tiers on site."
     },
     {
+      "slug": "drawasaurus",
+      "name": "Drawasaurus",
+      "play_mode": "live-rooms",
+      "category": "drawing",
+      "play_url": "https://www.drawasaurus.org/",
+      "sameround_url": "https://sameroundgames.com/games/drawasaurus/",
+      "no_account_required": true,
+      "round_minutes": 10,
+      "reset_schedule": "Live room (no daily reset)",
+      "verification_status": "verified",
+      "official_rules_url": "https://www.drawasaurus.org/",
+      "checked_at": "2026-12-24",
+      "notes": "First-party check of drawasaurus.org (2026-12-24) confirmed free browser drawing and guessing, Quick Play, Create Room and Private Rooms Join/Create options, and ad-supported play without mandatory download or login. Full live room round was not executed."
+    },
+    {
+      "slug": "drawize",
+      "name": "Drawize",
+      "play_mode": "live-rooms",
+      "category": "drawing",
+      "play_url": "https://www.drawize.com/",
+      "sameround_url": "https://sameroundgames.com/games/drawize/",
+      "no_account_required": true,
+      "round_minutes": 10,
+      "reset_schedule": "Live room (no daily reset)",
+      "verification_status": "verified",
+      "official_rules_url": "https://www.drawize.com/",
+      "checked_at": "2026-12-24",
+      "notes": "First-party check of drawize.com (2026-12-24) confirmed free browser Pictionary play, explicit 'No account needed' and 'Create a private room... No sign-up needed' copy, and ad-supported play with an optional Remove ads control. Full live room round was not executed."
+    },
+    {
       "slug": "gamingrooms",
       "name": "Quiz · GamingRooms",
       "play_mode": "live-rooms",
@@ -629,6 +659,21 @@
       "official_rules_url": "https://gamingrooms.net/quiz",
       "checked_at": "2026-12-22",
       "notes": "Official game page documents same daily set, midnight UTC reset, room-code join, up to 20 players and real-time scoring."
+    },
+    {
+      "slug": "gartic-io",
+      "name": "Gartic.io",
+      "play_mode": "live-rooms",
+      "category": "drawing",
+      "play_url": "https://gartic.io/",
+      "sameround_url": "https://sameroundgames.com/games/gartic-io/",
+      "no_account_required": true,
+      "round_minutes": 10,
+      "reset_schedule": "Live room (no daily reset)",
+      "verification_status": "verified",
+      "official_rules_url": "https://gartic.io/",
+      "checked_at": "2026-12-24",
+      "notes": "First-party check of gartic.io (2026-12-24) confirmed free browser play, nickname and language entry for Quick Play and custom Rooms without mandatory login, optional login for custom themes/favorites, and ad-supported access. Full live room round was not executed."
     },
     {
       "slug": "gartic-phone",
@@ -719,6 +764,21 @@
       "official_rules_url": "https://jinxed.party/",
       "checked_at": "2026-12-22",
       "notes": "Official site: real-time room-code play, up to 20 players, no sign-up or download."
+    },
+    {
+      "slug": "make-it-meme",
+      "name": "Make it Meme",
+      "play_mode": "live-rooms",
+      "category": "party",
+      "play_url": "https://makeitmeme.com/",
+      "sameround_url": "https://sameroundgames.com/games/make-it-meme/",
+      "no_account_required": true,
+      "round_minutes": 10,
+      "reset_schedule": "Live room (no daily reset)",
+      "verification_status": "verified",
+      "official_rules_url": "https://makeitmeme.com/",
+      "checked_at": "2026-12-24",
+      "notes": "First-party check of makeitmeme.com and inline FAQ (2026-12-24) confirmed free multiplayer browser play, Private game and Quick play modes, and 'No, you can play Make it Meme without an account'. Full live room round was not executed."
     },
     {
       "slug": "nobraingame",
