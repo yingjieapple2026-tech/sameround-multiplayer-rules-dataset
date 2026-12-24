@@ -3,15 +3,15 @@
   "updated_at": "2026-12-24",
   "source_site": "https://sameroundgames.com/",
   "summary": {
-    "total_games": 56,
+    "total_games": 57,
     "by_play_mode": {
-      "same-daily-challenge": 25,
+      "same-daily-challenge": 26,
       "share-results": 13,
       "live-rooms": 18
     },
-    "verified_count": 56,
+    "verified_count": 57,
     "pending_official_verification_count": 0,
-    "no_account_required_confirmed_count": 51,
+    "no_account_required_confirmed_count": 52,
     "no_account_required_unknown_count": 5
   },
   "games": [
@@ -239,6 +239,21 @@
       "official_rules_url": "https://puzzgrid.com/about",
       "checked_at": "2026-12-24",
       "notes": "Direct browser check of puzzgrid.com, /about, and Grid of the Day #125422 (2026-12-24) confirmed guest browser play without sign-in, 3-minute timer, 4x4 groups with 3-guess limit after two groups, free community archive, and optional PuzzGrid Pro membership. Full grid completion was not executed."
+    },
+    {
+      "slug": "puzzle-block-torture",
+      "name": "Puzzle Block Torture · Daily Torture",
+      "play_mode": "same-daily-challenge",
+      "category": "logic",
+      "play_url": "https://puzzleblocktorture.store/",
+      "sameround_url": "https://sameroundgames.com/games/puzzle-block-torture/",
+      "no_account_required": true,
+      "round_minutes": 5,
+      "reset_schedule": "00:00 UTC",
+      "verification_status": "verified",
+      "official_rules_url": "https://puzzleblocktorture.store/",
+      "checked_at": "2026-12-24",
+      "notes": "First-party check of puzzleblocktorture.store (2026-12-24) confirmed self-hosted free browser play (zero iframes), no account or download, Daily Torture shared three-cut puzzle resetting at midnight UTC with score sharing, and explicit attribution linking to Hyeomgyu's original GitHub version. Submitted via /for-creators/. Full daily solve was not executed."
     },
     {
       "slug": "semantle",

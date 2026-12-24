@@ -3,8 +3,8 @@
 
 Offline checks (default):
 - Top-level schema keys, date format, and summary counter consistency
-- Exact 56 game entries, unique slugs, and stable (play_mode, slug) ordering
-- Required per-game fields, valid play_mode enum, and 56/56 first-party verified status
+- Exact 57 game entries, unique slugs, and stable (play_mode, slug) ordering
+- Required per-game fields, valid play_mode enum, and 57/57 first-party verified status
 - Non-null HTTPS-only official_rules_url and play_url with zero third-party directory contamination
 
 Optional live check (--check-live):
@@ -94,8 +94,8 @@ def validate_offline(dataset_path: Path) -> tuple[list[str], dict | None]:
         errors.append("games must be a JSON array.")
         return errors, data
 
-    if len(games) != 56:
-        errors.append(f"Expected 56 games, found {len(games)}.")
+    if len(games) != 57:
+        errors.append(f"Expected 57 games, found {len(games)}.")
 
     seen_slugs: set[str] = set()
     mode_counts = {mode: 0 for mode in VALID_PLAY_MODES}
@@ -183,15 +183,15 @@ def validate_offline(dataset_path: Path) -> tuple[list[str], dict | None]:
         else:
             pending_count += 1
             errors.append(
-                f"{prefix}: expected verification_status='verified' after 56/56 audit, got {vstatus!r}"
+                f"{prefix}: expected verification_status='verified' after 57/57 audit, got {vstatus!r}"
             )
 
         if not isinstance(entry["notes"], str) or not entry["notes"].strip():
             errors.append(f"{prefix}: notes must be a non-empty string.")
 
-    if verified_count != 56 or pending_count != 0:
+    if verified_count != 57 or pending_count != 0:
         errors.append(
-            f"Expected all 56 games verified (0 pending), found verified={verified_count}, pending={pending_count}."
+            f"Expected all 57 games verified (0 pending), found verified={verified_count}, pending={pending_count}."
         )
 
     if sort_keys != sorted(sort_keys):
